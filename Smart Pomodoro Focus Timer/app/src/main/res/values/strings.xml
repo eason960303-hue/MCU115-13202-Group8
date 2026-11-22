@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Smart Pomodoro Focus Timer</string>
+    <string name="title_main">智慧番茄鐘專注計時器</string>
+    <string name="initial_time">25:00</string>
+    <string name="status_ready">準備對焦</string>
+    <string name="status_focusing">專注中...</string>
+    <string name="status_paused">已暫停</string>
+    <string name="status_stopped">已停止</string>
+    <string name="btn_start">開始對焦</string>
+    <string name="btn_pause">暫停</string>
+    <string name="btn_resume">繼續</string>
+    <string name="btn_stop">停止</string>
+    <string name="finish_title">焦點會議完成！</string>
+    <string name="finish_time">00:00</string>
+    <string name="btn_back">返回主頁</string>
+</resources>
