@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">AI ML Kit 翻譯 App</string>
+    <string name="source_text_hint">請輸入要翻譯的文字…</string>
+    <string name="translated_text_hint">翻譯結果將顯示在此處</string>
+    <string name="downloaded_models_label">已下載模型：%1$s</string>
+    <string name="downloading_model">正在下載語言模型…</string>
+    <string name="deleting_model">正在刪除語言模型…</string>
+    <string name="download_model">下載模型</string>
+    <string name="delete_model">刪除模型</string>
+    <string name="translate_progress">翻譯中…</string>
+    <string name="unknown_error">發生未知錯誤。</string>
+    <string name="swap_languages">切換語言</string>
+    <string name="clear_text">清除文字</string>
+    <string name="source_language">來源語言</string>
+    <string name="target_language">目標語言</string>
+    <string name="offline_mode_note">提示：點擊「下載模型」後，即可在無網路時離線翻譯該語言。</string>
+</resources>
